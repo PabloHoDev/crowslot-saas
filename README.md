@@ -3,7 +3,7 @@
 Agenda, clientes, equipe e assinaturas para salões e barbearias.
 SaaS **multi-tenant** feito com Next.js (App Router), Prisma, PostgreSQL e Stripe.
 
-![CI](https://github.com/PabloHoDev/-SaaS-multi-tenant-com-assinaturas---Crowslot/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/PabloHoDev/crowslot-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/PabloHoDev/crowslot-saas/actions/workflows/ci.yml)
 
 > Projeto de portfólio. O foco está nos problemas reais de um SaaS B2B: isolamento de dados
 > entre empresas, controle de acesso por papel, cobrança recorrente e integridade dos dados.
@@ -148,7 +148,7 @@ Requisitos: Node.js 22+ e um PostgreSQL (o [Neon](https://neon.tech) tem plano g
 ou use `docker compose up -d`).
 
 ```bash
-git clone https://github.com/PabloHoDev/-SaaS-multi-tenant-com-assinaturas---Crowslot.git crowslot
+git clone https://github.com/PabloHoDev/crowslot-saas.git crowslot
 cd crowslot
 npm install
 cp .env.example .env          # preencha DATABASE_URL (e DIRECT_URL, se usar Neon)
